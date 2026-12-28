@@ -1,7 +1,7 @@
 <p align="center"><img src="public/icon/128.png" width="82" alt=""></p>
 <h1 align="center">Neptune Capture</h1>
 <p align="center"><strong>From a live page to an AI-ready design brief.</strong></p>
-<p align="center">Chrome MV3 &nbsp; / &nbsp; WXT + React + TypeScript &nbsp; / &nbsp; English · Русский</p>
+<p align="center">Chrome MV3 &nbsp; / &nbsp; WXT + React + TypeScript &nbsp; / &nbsp; English & Русский</p>
 <p align="center"><a href="#install">Install</a> · <a href="#workflow">Workflow</a> · <a href="#privacy">Privacy</a> · <a href="#ru">На русском</a></p>
 
 ![Global DNA in English: page palette, typography and Markdown preview](docs/global.png)
