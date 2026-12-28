@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Turn a page’s design tokens, layout and selected components into a Markdown prompt."
+  },
+  "restricted": {
+    "message": "Chrome restricted access to this page"
+  }
+}
